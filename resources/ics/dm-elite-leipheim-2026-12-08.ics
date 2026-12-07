@@ -23,11 +23,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b1bfa266611a25f1@boxsport-harz.de
-DTSTAMP:20261101T110000Z
+DTSTAMP:20261207T130000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261213
 SUMMARY:Deutsche Meisterschaften Elite (Frauen und Männer)
-LOCATION:Güssenhalle\, Leipheim
+LOCATION:Güssenhalle Leipheim\, Andreas-Weiss-Straße 3\, 89340 Leipheim
 DESCRIPTION:Mehr Infos: https://www.boxsport-harz.de/Kalender.html
 URL:https://www.boxsport-harz.de/Kalender.html
 END:VEVENT

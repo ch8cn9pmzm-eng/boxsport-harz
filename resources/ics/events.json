@@ -243,9 +243,9 @@
   {
     "id": "dm-elite-leipheim-2026-12-08",
     "summary": "Deutsche Meisterschaften Elite (Frauen und Männer)",
-    "location": "Güssenhalle, Leipheim",
+    "location": "Güssenhalle Leipheim, Andreas-Weiss-Straße 3, 89340 Leipheim",
     "ics": "resources/ics/dm-elite-leipheim-2026-12-08.ics",
-    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Deutsche%20Meisterschaften%20Elite%20%28Frauen%20und%20M%C3%A4nner%29&details=Mehr%20Infos%3A%20https%3A%2F%2Fwww.boxsport-harz.de%2FKalender.html&location=G%C3%BCssenhalle%2C%20Leipheim&ctz=Europe%2FBerlin&dates=20261208%2F20261213",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Deutsche%20Meisterschaften%20Elite%20%28Frauen%20und%20M%C3%A4nner%29&details=Mehr%20Infos%3A%20https%3A%2F%2Fwww.boxsport-harz.de%2FKalender.html&location=G%C3%BCssenhalle%20Leipheim%2C%20Andreas-Weiss-Stra%C3%9Fe%203%2C%2089340%20Leipheim&ctz=Europe%2FBerlin&dates=20261208%2F20261213",
     "page": null,
     "kalender_match": "Deutsche Meisterschaften Elite",
     "all_day": true,
@@ -253,7 +253,7 @@
     "end_dt": null,
     "start_date": "20261208",
     "end_date_exclusive": "20261213",
-    "source": "Kalender.html: 08.–12.12.2026, Leipheim (Güssenhalle); keine Uhrzeit → ganztägig",
+    "source": "DBV 01.12.2026 / VfL Leipheim: Güssenhalle, Andreas-Weiss-Straße 3; Wettkämpfe 09.–12.12. (Ausschreibung 08.–12.12.) → ganztägig",
     "page_url": "https://www.boxsport-harz.de/Kalender.html"
   },
   {
@@ -575,5 +575,21 @@
     "end_date_exclusive": "20271031",
     "source": "DBV, Terminübersicht Deutsche Meisterschaften: 26.&ndash;30.10.2027, Remscheid (Nordrhein-Westfalen)",
     "page_url": "https://www.boxsport-harz.de/Kalender.html"
+  },
+  {
+    "id": "wba-youth-titelkampf-halle-2026-12-20",
+    "summary": "WBA-Juniorentitelkampf: Arminius Rolle gegen Sándor Szabó",
+    "location": "Box-Club Halle, Hemingwaystraße 21, 06126 Halle (Saale)",
+    "ics": "resources/ics/wba-youth-titelkampf-halle-2026-12-20.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=WBA-Juniorentitelkampf%3A%20Arminius%20Rolle%20gegen%20S%C3%A1ndor%20Szab%C3%B3&details=Mehr%20Infos%3A%20https%3A%2F%2Fwww.boxsport-harz.de%2FWBA-Youth-Titelkampf-Halle-2026-12-20.html&location=Box-Club%20Halle%2C%20Hemingwaystra%C3%9Fe%2021%2C%2006126%20Halle%20%28Saale%29&ctz=Europe%2FBerlin&dates=20261220%2F20261221",
+    "page": "WBA-Youth-Titelkampf-Halle-2026-12-20.html",
+    "kalender_match": "Arminius Rolle",
+    "all_day": true,
+    "start_dt": null,
+    "end_dt": null,
+    "start_date": "20261220",
+    "end_date_exclusive": "20261221",
+    "source": "Volksstimme/dpa 01.12.2026, Halle Aas 06.12.2026, rundeeins.de; keine Uhrzeit → ganztägig; nur geladene Gäste",
+    "page_url": "https://www.boxsport-harz.de/WBA-Youth-Titelkampf-Halle-2026-12-20.html"
   }
 ]
