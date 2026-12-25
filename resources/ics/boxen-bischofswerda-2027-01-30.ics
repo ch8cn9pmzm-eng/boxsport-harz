@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VTIMEZONE
 TZID:Europe/Berlin
-X-LIC-LOCATION:Europe/Berlin
+X-LIC-LOCATION:Turnhalle Süd 1\, Dietrich-Bonhoeffer-Straße 41\, 01877 Bischofswerda
 BEGIN:DAYLIGHT
 TZOFFSETFROM:+0100
 TZOFFSETTO:+0200
@@ -23,11 +23,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:79cadd7cbb09ea5b@boxsport-harz.de
-DTSTAMP:20261225T083000Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
+DTSTAMP:20261225T085000Z
+DTSTART;TZID=Europe/Berlin:20270130T160000
+DTEND;TZID=Europe/Berlin:20270130T230000
 SUMMARY:Boxen in Bischofswerda
-LOCATION:Bischofswerda (Sachsen)
+LOCATION:Turnhalle Süd 1\, Dietrich-Bonhoeffer-Straße 41\, 01877 Bischofswerda
 DESCRIPTION:Mehr Infos: https://www.boxsport-harz.de/Kalender.html
 URL:https://www.boxsport-harz.de/Kalender.html
 END:VEVENT

@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VTIMEZONE
 TZID:Europe/Berlin
-X-LIC-LOCATION:Europe/Berlin
+X-LIC-LOCATION:Boxhalle Torgau\, Eilenburger Straße 59\, 04860 Torgau
 BEGIN:DAYLIGHT
 TZOFFSETFROM:+0100
 TZOFFSETTO:+0200
@@ -23,11 +23,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:43a7c5feb3fb5fa0@boxsport-harz.de
-DTSTAMP:20261225T083000Z
-DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270502
+DTSTAMP:20261225T085000Z
+DTSTART;TZID=Europe/Berlin:20270501T180000
+DTEND;TZID=Europe/Berlin:20270501T230000
 SUMMARY:Sachsen Offene Frauenmeisterschaft Torgau
-LOCATION:Torgau (Sachsen)
+LOCATION:Boxhalle Torgau\, Eilenburger Straße 59\, 04860 Torgau
 DESCRIPTION:Mehr Infos: https://www.boxsport-harz.de/Kalender.html
 URL:https://www.boxsport-harz.de/Kalender.html
 END:VEVENT
