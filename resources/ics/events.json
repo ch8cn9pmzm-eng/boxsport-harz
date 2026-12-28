@@ -321,6 +321,22 @@
     "page_url": "https://www.boxsport-harz.de/Paradise-Fight-Gala-Jena-2027-02-13.html"
   },
   {
+    "id": "saalebogen-box-cup-bad-blankenburg-2027-02-26",
+    "summary": "1. Saalebogen Box-Cup",
+    "location": "Landessportschule Bad Blankenburg, Werner-Seelenbinder-Halle, Wirbacher Straße 10, 07422 Bad Blankenburg",
+    "ics": "resources/ics/saalebogen-box-cup-bad-blankenburg-2027-02-26.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=1.%20Saalebogen%20Box-Cup&details=Mehr%20Infos%3A%20https%3A%2F%2Fwww.boxsport-harz.de%2FSaalebogen-Box-Cup-Bad-Blankenburg-2027-02-26.html&location=Landessportschule%20Bad%20Blankenburg%2C%20Werner-Seelenbinder-Halle%2C%20Wirbacher%20Stra%C3%9Fe%2010%2C%2007422%20Bad%20Blankenburg&ctz=Europe%2FBerlin&dates=20270226%2F20270228",
+    "page": "Saalebogen-Box-Cup-Bad-Blankenburg-2027-02-26.html",
+    "kalender_match": "Saalebogen Box-Cup",
+    "all_day": true,
+    "start_dt": null,
+    "end_dt": null,
+    "start_date": "20270226",
+    "end_date_exclusive": "20270228",
+    "source": "1. SSV Saalfeld 92 + Thüringer Box-Verband: 26./27.02.2027, Landessportschule Bad Blankenburg; Wettkampftage Freitag und Samstag → ganztägig über beide Tage",
+    "page_url": "https://www.boxsport-harz.de/Saalebogen-Box-Cup-Bad-Blankenburg-2027-02-26.html"
+  },
+  {
     "id": "thueringer-meisterschaft-2027-03-13",
     "summary": "36. Thüringer Meisterschaft im Boxen",
     "location": "Unstruthalle Sömmerda, Fichtestraße 23, 99610 Sömmerda",
