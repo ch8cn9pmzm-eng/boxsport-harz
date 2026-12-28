@@ -655,5 +655,37 @@
     "end_date_exclusive": "20271003",
     "source": "Facebook-Plakat PFB Boxen LIVE: 2. Oktober 2027, Columbiahalle Berlin, Livestream ab 20:20 Uhr; Beginn vor Ort unbekannt → ganztägig",
     "page_url": "https://www.boxsport-harz.de/Kalender.html"
+  },
+  {
+    "id": "sin-city-boxnacht-bad-dueben-2027-06-05",
+    "summary": "Sin City Boxnacht",
+    "location": "Hotel National, Ritterstraße 16, 04849 Bad Düben",
+    "ics": "resources/ics/sin-city-boxnacht-bad-dueben-2027-06-05.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sin%20City%20Boxnacht&details=Mehr%20Infos%3A%20https%3A%2F%2Fwww.boxsport-harz.de%2FSin-City-Boxnacht-Bad-Dueben-2027-06-05.html&location=Hotel%20National%2C%20Ritterstra%C3%9Fe%2016%2C%2004849%20Bad%20D%C3%BCben&ctz=Europe%2FBerlin&dates=20270605T163000%2F20270605T230000",
+    "page": "Sin-City-Boxnacht-Bad-Dueben-2027-06-05.html",
+    "kalender_match": "Sin City Boxnacht",
+    "all_day": false,
+    "start_dt": "20270605T163000",
+    "end_dt": "20270605T230000",
+    "start_date": null,
+    "end_date_exclusive": null,
+    "source": "Facebook-Flyer Inside the Boxing: 05.06.2027, Hotel National Bad Düben, Einlass 15:30, Beginn 16:30, Aftershowparty ab 21:00; Ende nicht angegeben → 23:00",
+    "page_url": "https://www.boxsport-harz.de/Sin-City-Boxnacht-Bad-Dueben-2027-06-05.html"
+  },
+  {
+    "id": "ost-deutsche-meisterschaft-halle-2027-11-20",
+    "summary": "3. Ost-Deutsche Meisterschaft & Newcomer Cup",
+    "location": "Sporthalle Bildungszentrum, Am Stadion 8, 06122 Halle (Saale)",
+    "ics": "resources/ics/ost-deutsche-meisterschaft-halle-2027-11-20.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=3.%20Ost-Deutsche%20Meisterschaft%20%26%20Newcomer%20Cup&details=Mehr%20Infos%3A%20https%3A%2F%2Fwww.boxsport-harz.de%2FOst-Deutsche-Meisterschaft-Halle-2027-11-20.html&location=Sporthalle%20Bildungszentrum%2C%20Am%20Stadion%208%2C%2006122%20Halle%20%28Saale%29&ctz=Europe%2FBerlin&dates=20271120%2F20271121",
+    "page": "Ost-Deutsche-Meisterschaft-Halle-2027-11-20.html",
+    "kalender_match": "Ost-Deutsche Meisterschaft",
+    "all_day": true,
+    "start_dt": null,
+    "end_dt": null,
+    "start_date": "20271120",
+    "end_date_exclusive": "20271121",
+    "source": "Facebook-Flyer Bazuka Gym / Kihapp: 20.11.2027, Sporthalle Bildungszentrum Halle; Beginn der Wettkämpfe nicht veröffentlicht → ganztägig",
+    "page_url": "https://www.boxsport-harz.de/Ost-Deutsche-Meisterschaft-Halle-2027-11-20.html"
   }
 ]
